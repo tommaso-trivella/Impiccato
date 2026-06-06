@@ -2,8 +2,6 @@
 
 Un gioco dell'impiccato in tempo reale sviluppato in **Java** che utilizza un'architettura Client-Server basata su connessioni **Socket TCP**. 
 
-Il progetto è stato realizzato come lavoro di gruppo scolastico (Capolavoro del 4° anno), collaborando in team attraverso **Git** e **GitHub**.
-
 ## 🚀 Funzionalità
 * **Multiplayer in tempo reale:** Supporta due giocatori connessi contemporaneamente che si sfidano sulla stessa parola.
 * **Architettura Client-Server:** Divisione netta tra la logica di gioco (Server) e la visualizzazione dell'utente (Client).
